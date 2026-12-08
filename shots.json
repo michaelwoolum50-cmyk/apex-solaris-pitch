@@ -1,0 +1,29 @@
+{
+  "viewport": {
+    "width": 1280,
+    "height": 800
+  },
+  "format": "jpeg",
+  "shots": [
+    {
+      "file": "screenshots/1-match-action.jpg",
+      "query": "?shot=match&seed=2026",
+      "description": "Live second-half open play: rising curved strike with 3D trajectory arc, separated ground shadow, active stamina ring, passing lane, diving goalkeeper, both goals, stadium crowd, and broadcast scoreboard."
+    },
+    {
+      "file": "screenshots/2-kickoff-title.jpg",
+      "query": "?shot=kickoff&seed=2026",
+      "description": "Opening title & formation selector framed over the live kickoff pitch with both 5v5 squads lined up, ball on center spot, and 0-0 / 00:00 scoreboard."
+    },
+    {
+      "file": "screenshots/3-goal-celebration.jpg",
+      "query": "?shot=goal&seed=2026",
+      "description": "Goal celebration: curved rising shot rippling the back net mesh, jumping scarf-waving crowd with camera flashes and confetti burst, GOAL! broadcast banner, and updated scoreboard."
+    },
+    {
+      "file": "screenshots/4-fulltime.jpg",
+      "query": "?shot=fulltime&seed=2026",
+      "description": "Full-time 90:00 match summary with final score, scorer timeline, comparative possession/shots/passing/press recovery stats, and Play Again CTA."
+    }
+  ]
+}
